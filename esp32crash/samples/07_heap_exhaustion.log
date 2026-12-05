@@ -1,0 +1,64 @@
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13260
+load:0x40080400,len:3048
+entry 0x4008064c
+I (31) boot: ESP-IDF v5.1.2 2nd stage bootloader
+I (163) boot: Loaded app from partition at offset 0x10000
+I (178) cpu_start: Multicore app
+I (179) app_init: Project name:     telemetry_uploader
+I (184) app_init: App version:      3.1.0
+I (193) app_init: ELF file SHA256:  5f0d9c22b7a1e648
+I (199) app_init: ESP-IDF:          v5.1.2
+I (204) main: booting telemetry uploader
+I (209) main: 2 endpoints configured, batch size 32
+I (1041) wifi: connected, rssi -58
+I (1100) http: POST https://api.example.com/v1/telemetry
+I (2400) esp-tls: handshake start
+E (2512) heap_caps: malloc failed: size=16720, caps=0x3ff
+E (2512) esp-tls: Failed to open new connection
+E (2520) http: request failed, retrying in 5 s
+I (2521) app: free heap 9120 bytes, largest free block 2048 bytes
+I (7520) http: POST https://api.example.com/v1/telemetry
+E (7540) heap_caps: malloc failed: size=16720, caps=0x3ff
+E (7540) esp-tls: Failed to open new connection
+I (7541) app: free heap 8800 bytes, largest free block 2048 bytes
+E (9000) app: malloc failed: size=32768
+ESP_ERROR_CHECK failed: esp_err_t 0x101 (ESP_ERR_NO_MEM) at 0x400d3c1a
+file: "../main/http_client.c" line 142
+func: http_get
+expression: buf = malloc(len)
+
+abort() was called at PC 0x400d3c1a on core 0
+
+Core  0 register dump:
+PC      : 0x400d3c1a  PS      : 0x00060330  A0      : 0x800d4c19  A1      : 0x3ffb9f20
+EXCVADDR: 0x00000000  LBEG    : 0x400014fd  LEND    : 0x4000150d  LCOUNT  : 0xffffffff
+
+Backtrace: 0x400d3c1a:0x3ffb9f20 0x400d4c16:0x3ffb9f50 0x400d3f45:0x3ffb9f80
+
+ELF file SHA256: 5f0d9c22b7a1e648
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13260
+load:0x40080400,len:3048
+entry 0x4008064c
+I (31) boot: ESP-IDF v5.1.2 2nd stage bootloader
+I (163) boot: Loaded app from partition at offset 0x10000
+I (204) main: booting telemetry uploader
+I (1041) wifi: connected, rssi -58
+I (1100) http: POST https://api.example.com/v1/telemetry
+E (2512) heap_caps: malloc failed: size=16720, caps=0x3ff
+E (2520) http: request failed, retrying in 5 s

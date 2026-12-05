@@ -1,0 +1,68 @@
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13260
+load:0x40080400,len:3048
+entry 0x4008064c
+I (31) boot: ESP-IDF v5.1.2 2nd stage bootloader
+I (31) boot: chip revision: v3.0
+I (163) boot: Loaded app from partition at offset 0x10000
+I (178) cpu_start: Multicore app
+I (178) cpu_start: cpu freq: 240000000 Hz
+I (179) app_init: Project name:     greenhouse
+I (184) app_init: App version:      0.9.3
+I (193) app_init: ELF file SHA256:  9a71c0de44b1f2aa
+I (199) app_init: ESP-IDF:          v5.1.2
+I (204) main: greenhouse controller starting
+I (209) main: 6 sensors, 2 relays, telemetry every 30 s
+I (214) wifi: init done, connecting to "greenhouse-iot"
+I (1041) net: got ip 192.168.1.57
+I (1042) mqtt: connecting to broker.local:1883
+I (1500) mqtt: connected, subscribing to cmd/#
+I (1510) main: telemetry task started
+I (3012) sensor: reading bus 0x76
+I (3016) sensor: reading bus 0x77
+I (3021) relay: state 1
+E (15234) task_wdt: Task watchdog got triggered. The following tasks did not reset the watchdog in time:
+E (15234) task_wdt:  - IDLE1 (CPU 1)
+E (15234) task_wdt: Tasks currently running:
+E (15234) task_wdt: CPU 0: IDLE0
+E (15234) task_wdt: CPU 1: sensor_task
+E (15234) task_wdt: Aborting.
+abort() was called at PC 0x4008a1f3 on core 1
+
+Core  1 register dump:
+PC      : 0x4008a1f3  PS      : 0x00060730  A0      : 0x800d9b1d  A1      : 0x3ffb7f30
+A2      : 0x00000000  A3      : 0x00000000  A4      : 0x3ffb7f50  A5      : 0x00000001
+A6      : 0x00000000  A7      : 0x00000000  A8      : 0x800d9b1d  A9      : 0x3ffb7f30
+A10     : 0x00000000  A11     : 0x3ffb7f60  A12     : 0x00000000  A13     : 0x00000000
+A14     : 0x00000001  A15     : 0x00000000  SAR     : 0x00000000  EXCCAUSE: 0x0000001c
+EXCVADDR: 0x00000000  LBEG    : 0x400014fd  LEND    : 0x4000150d  LCOUNT  : 0xffffffff
+
+Backtrace: 0x4008a1f3:0x3ffb7f30 0x400d9b1a:0x3ffb7f50 0x400d4c1e:0x3ffb7f80 0x400d3f45:0x3ffb7fb0
+
+ELF file SHA256: 9a71c0de44b1f2aa
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13260
+load:0x40080400,len:3048
+entry 0x4008064c
+I (31) boot: ESP-IDF v5.1.2 2nd stage bootloader
+I (163) boot: Loaded app from partition at offset 0x10000
+I (178) cpu_start: Multicore app
+I (179) app_init: Project name:     greenhouse
+I (204) main: greenhouse controller starting
+I (214) wifi: init done, connecting to "greenhouse-iot"
+I (1041) net: got ip 192.168.1.57
+I (1510) main: telemetry task started

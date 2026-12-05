@@ -1,0 +1,57 @@
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13260
+load:0x40080400,len:3048
+entry 0x4008064c
+I (31) boot: ESP-IDF v5.1.2 2nd stage bootloader
+I (163) boot: Loaded app from partition at offset 0x10000
+I (178) cpu_start: Multicore app
+I (179) app_init: Project name:     json_gateway
+I (184) app_init: App version:      1.0.7
+I (193) app_init: ELF file SHA256:  77ab01cd3ef4a902
+I (199) app_init: ESP-IDF:          v5.1.2
+I (204) main: starting mqtt bridge
+I (209) main: parse task stack 3072 bytes
+I (2140) bridge: received 41 bytes on topic telemetry
+I (2150) bridge: parsing payload
+I (2160) bridge: building JSON document
+***ERROR*** A stack overflow in task parse_task has been detected.
+
+Backtrace: 0x4008b1a2:0x3ffb9e10 0x4008e3c4:0x3ffb9e40 0x400d7f12:0x3ffb9e70 0x400d3f45:0x3ffb9eb0
+
+ELF file SHA256: 77ab01cd3ef4a902
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13260
+load:0x40080400,len:3048
+entry 0x4008064c
+I (31) boot: ESP-IDF v4.4.4 2nd stage bootloader
+I (163) boot: Loaded app from partition at offset 0x10000
+I (178) cpu_start: Multicore app
+I (204) main: starting mqtt bridge
+I (2140) bridge: received 41 bytes on topic telemetry
+I (2150) bridge: parsing payload
+Guru Meditation Error: Core  1 panic'ed (Unhandled debug exception).
+Debug exception reason: Stack canary watchpoint triggered (parse_task)
+
+Core  1 register dump:
+PC      : 0x4008e6c0  PS      : 0x00060f30  A0      : 0x800d7f35  A1      : 0x3ffb9d90
+EXCVADDR: 0x00000000  LBEG    : 0x400014fd  LEND    : 0x4000150d  LCOUNT  : 0xffffffff
+
+Backtrace: 0x4008e6c0:0x3ffb9d90 0x400d7f12:0x3ffb9dc0 0x400d3f45:0x3ffb9df0
+
+ELF file SHA256: 77ab01cd3ef4a902
+
+Rebooting...
