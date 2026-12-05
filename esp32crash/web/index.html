@@ -215,7 +215,10 @@ $("file").addEventListener("change", (event) => {
 $("log").addEventListener("keydown", (event) => {
   if ((event.ctrlKey || event.metaKey) && event.key === "Enter") run();
 });
-loadSamples();
+loadSamples().then(() => {
+  const wanted = new URLSearchParams(location.search).get("sample");
+  if (wanted) { $("samples").value = wanted; loadSample(wanted); }
+});
 </script>
 </body>
 </html>
