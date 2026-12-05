@@ -9,7 +9,7 @@ description = "Read an ESP32 serial log and explain the crash in plain English. 
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }
-authors = [{ name = "Adhamsofts" }]
+authors = [{ name = "ZaRedBlade" }]
 keywords = ["esp32", "esp-idf", "embedded", "debugging", "guru-meditation", "watchdog"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -26,7 +26,7 @@ classifiers = [
 esp32-crash-decoder = "esp32crash.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/Adhamsofts/esp32-crash-decoder"
+Homepage = "https://github.com/ZaRedBlade/esp32-crash-decoder"
 
 [tool.setuptools.packages.find]
 include = ["esp32crash*"]

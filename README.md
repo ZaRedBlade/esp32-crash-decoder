@@ -194,5 +194,5 @@ MIT. See `LICENSE`.
 
 Found a log it gets wrong? That is the most useful bug report there is. Send it
 to **Elbrensh9@gmail.com**, or open an issue at
-https://github.com/Adhamsofts/esp32-crash-decoder. See `CHANGELOG.md` for what
+https://github.com/ZaRedBlade/esp32-crash-decoder. See `CHANGELOG.md` for what
 changed between versions.
