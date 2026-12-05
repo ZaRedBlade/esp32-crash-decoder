@@ -32,4 +32,4 @@ Homepage = "https://github.com/Adhamsofts/esp32-crash-decoder"
 include = ["esp32crash*"]
 
 [tool.setuptools.package-data]
-esp32crash = ["web/*.html"]
+esp32crash = ["web/*.html", "samples/*.log"]
