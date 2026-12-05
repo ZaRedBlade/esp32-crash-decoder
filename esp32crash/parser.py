@@ -521,11 +521,13 @@ def parse_log(text: str, source: str = "<input>") -> Log:
                 if re.match(r"^[\w./\-]+\.(?:c|cc|cpp|h|hpp):\d+$", part):
                     file_name, _, number = part.rpartition(":")
                     file_line = int(number)
-            if parts and parts[0] not in ("(",):
-                expression = parts[0]
             paren = re.search(r"\(([^()]*)\)\s*$", detail)
             if paren:
-                function = paren.group(1)
+                condition = paren.group(1).strip()
+                if condition:
+                    expression = condition
+                if parts and parts[0] not in ("(",):
+                    function = parts[0]
             log.asserts.append(
                 AssertFailure(
                     line_no=pos + 1,
